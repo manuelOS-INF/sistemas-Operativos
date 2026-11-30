@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title description">
+  <title id="title">Sistemas operativos actuales en distintos dispositivos</title>
+  <desc id="description">Ilustración de un ordenador, un teléfono y un servidor para representar sistemas operativos de escritorio, móviles y de servidor.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12213a"/>
+      <stop offset="1" stop-color="#203d59"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#41d6c3"/>
+      <stop offset="1" stop-color="#31a8d1"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#07111f" flood-opacity=".3"/>
+    </filter>
+  </defs>
+  <rect width="960" height="520" rx="28" fill="url(#background)"/>
+  <circle cx="105" cy="90" r="95" fill="#41d6c3" opacity=".06"/>
+  <circle cx="850" cy="445" r="120" fill="#31a8d1" opacity=".07"/>
+
+  <text x="480" y="58" fill="#f3f8ff" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="middle">Sistemas operativos actuales</text>
+  <text x="480" y="88" fill="#b9c9dc" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle">Un sistema para cada tipo de dispositivo</text>
+
+  <g filter="url(#shadow)">
+    <rect x="95" y="133" width="360" height="218" rx="17" fill="#eaf1f8"/>
+    <rect x="111" y="149" width="328" height="184" rx="8" fill="#182b43"/>
+    <rect x="111" y="149" width="328" height="184" rx="8" fill="url(#accent)" opacity=".16"/>
+    <circle cx="275" cy="240" r="45" fill="none" stroke="#9fe9e5" stroke-width="3" opacity=".8"/>
+    <path d="M253 241h44M275 219v44" stroke="#9fe9e5" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+    <path d="M219 351h112l18 22H201z" fill="#c7d4e2"/>
+    <path d="M243 351h64l5 8h-74z" fill="#9eafc2"/>
+    <text x="275" y="405" fill="#f3f8ff" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle">Ordenadores</text>
+    <text x="275" y="429" fill="#b9c9dc" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle">Windows · macOS · GNU/Linux</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="516" y="137" width="139" height="243" rx="23" fill="#eaf1f8"/>
+    <rect x="526" y="159" width="119" height="197" rx="12" fill="#182b43"/>
+    <rect x="526" y="159" width="119" height="197" rx="12" fill="url(#accent)" opacity=".2"/>
+    <rect x="568" y="145" width="34" height="4" rx="2" fill="#97aabe"/>
+    <circle cx="585" cy="368" r="5" fill="#97aabe"/>
+    <g fill="#eaf8ff" opacity=".9">
+      <rect x="545" y="195" width="26" height="26" rx="7"/>
+      <rect x="579" y="195" width="26" height="26" rx="7" fill="#91e4d8"/>
+      <rect x="613" y="195" width="20" height="26" rx="7" fill="#9dc9f4"/>
+      <rect x="545" y="229" width="26" height="26" rx="7" fill="#9dc9f4"/>
+      <rect x="579" y="229" width="26" height="26" rx="7"/>
+      <rect x="613" y="229" width="20" height="26" rx="7" fill="#91e4d8"/>
+    </g>
+    <text x="585" y="405" fill="#f3f8ff" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle">Móviles</text>
+    <text x="585" y="429" fill="#b9c9dc" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle">Android · iOS</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="714" y="151" width="151" height="73" rx="12" fill="#eaf1f8"/>
+    <rect x="727" y="164" width="125" height="46" rx="6" fill="#243d58"/>
+    <circle cx="741" cy="178" r="4" fill="#62dfc6"/>
+    <circle cx="741" cy="195" r="4" fill="#62dfc6"/>
+    <path d="M755 178h81M755 195h81" stroke="#91a9c1" stroke-width="3" stroke-linecap="round"/>
+
+    <rect x="714" y="239" width="151" height="73" rx="12" fill="#eaf1f8"/>
+    <rect x="727" y="252" width="125" height="46" rx="6" fill="#243d58"/>
+    <circle cx="741" cy="266" r="4" fill="#62dfc6"/>
+    <circle cx="741" cy="283" r="4" fill="#62dfc6"/>
+    <path d="M755 266h81M755 283h81" stroke="#91a9c1" stroke-width="3" stroke-linecap="round"/>
+
+    <rect x="714" y="327" width="151" height="73" rx="12" fill="#eaf1f8"/>
+    <rect x="727" y="340" width="125" height="46" rx="6" fill="#243d58"/>
+    <circle cx="741" cy="354" r="4" fill="#62dfc6"/>
+    <circle cx="741" cy="371" r="4" fill="#62dfc6"/>
+    <path d="M755 354h81M755 371h81" stroke="#91a9c1" stroke-width="3" stroke-linecap="round"/>
+
+    <text x="789" y="429" fill="#f3f8ff" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle">Servidores</text>
+    <text x="789" y="453" fill="#b9c9dc" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle">GNU/Linux · Windows Server</text>
+  </g>
+
+  <path d="M459 255h42m-10-10 10 10-10 10M670 255h30m-10-10 10 10-10 10" fill="none" stroke="#70d9d3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
